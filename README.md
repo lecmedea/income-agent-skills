@@ -1,23 +1,47 @@
-# Income Agent Skills (Grok / Codex)
+# Universal Skills Bundle
 
-Набор skills для автономного поиска заказов и маркетинга РФ 2026.
+Portable bundle of the installed agent skills for:
 
-| Skill | Описание |
-|-------|----------|
-| [income-agent](./income-agent/) | Hunt → Propose → Deliver → Report |
-| [income-agent-schedule](./income-agent-schedule/) | Расписание без лишних токенов |
-| [income-agent-autonomy](./income-agent-autonomy/) | Легальная автономия заработка |
-| [russian-marketing-2026](./russian-marketing-2026/) | Тренды Чижова 2026 |
+- ChatGPT / Codex
+- Claude Code
+- Grok
+- DeepSeek Harness
+- Kimi
 
-## Установка в Grok
+The bundle uses the standard `SKILL.md` format. The skill content is kept in
+`skills/`; adapters in `adapters/` explain the installation path for each host.
+
+## Install
 
 ```bash
-cp -R income-agent ~/.grok/skills/
-cp -R income-agent-schedule ~/.grok/skills/
-cp -R income-agent-autonomy ~/.grok/skills/
-cp -R russian-marketing-2026 ~/.grok/skills/
+# ChatGPT / Codex
+cp -R skills/* ~/.agents/skills/
+
+# Claude Code
+cp -R skills/* ~/.claude/skills/
+
+# Grok
+cp -R skills/* ~/.grok/skills/
 ```
 
-Hub (Telegram + Desktop): [income-agent-hub](https://github.com/lecmedea/income-agent-hub)
+For DeepSeek Harness and Kimi, use the host-specific instructions in
+`adapters/deepseek-harness/` and `adapters/kimi/`. If the host exposes a custom
+skills directory, point it at this repository's `skills/` folder.
 
-Оператор: ИП Бежаев Сергей Викторович · @notoruis
+## Contents
+
+The bundle includes the three requested GitHub sources, all 173 Headcount
+skills, and the seven LobeHub skills installed for this workspace. See
+`skills/manifest.json` for source, version and destination metadata.
+
+## Safety
+
+No credentials, tokens, Market CLI state, or local workflow secrets are included.
+External service setup and credential configuration remain the responsibility of
+the user and are never performed by the skill bundle itself.
+
+## Licensing
+
+Upstream skill files remain in their original directories. See
+`NOTICE.md` and each skill's own license/metadata for attribution and usage
+terms.

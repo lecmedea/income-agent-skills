@@ -1,0 +1,1288 @@
+{
+  "bundle_version": "1.0.0",
+  "generated_at": "2026-12-02",
+  "skill_count": 183,
+  "skills": [
+    {
+      "name": "deep-research",
+      "skill_name": "deep-research",
+      "version": "1.0.3",
+      "source": "https://github.com/B143KC47/deep-research-skill",
+      "path": "skills/deep-research"
+    },
+    {
+      "name": "max-messenger",
+      "skill_name": "max-messenger",
+      "version": null,
+      "source": "https://github.com/max-messenger/max-agents-skill",
+      "path": "skills/max-messenger"
+    },
+    {
+      "name": "headcount-corporate-strategy-chief-strategy-officer",
+      "skill_name": "chief-strategy-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-corporate-strategy-chief-strategy-officer"
+    },
+    {
+      "name": "headcount-corporate-strategy-market-entry",
+      "skill_name": "market-entry",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-corporate-strategy-market-entry"
+    },
+    {
+      "name": "headcount-corporate-strategy-mergers-and-acquisitions",
+      "skill_name": "mergers-and-acquisitions",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-corporate-strategy-mergers-and-acquisitions"
+    },
+    {
+      "name": "headcount-corporate-strategy-portfolio-strategy",
+      "skill_name": "portfolio-strategy",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-corporate-strategy-portfolio-strategy"
+    },
+    {
+      "name": "headcount-corporate-strategy-scenario-planning",
+      "skill_name": "scenario-planning",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-corporate-strategy-scenario-planning"
+    },
+    {
+      "name": "headcount-corporate-strategy-strategic-alliances",
+      "skill_name": "strategic-alliances",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-corporate-strategy-strategic-alliances"
+    },
+    {
+      "name": "headcount-customer-experience-chief-customer-officer",
+      "skill_name": "chief-customer-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-customer-experience-chief-customer-officer"
+    },
+    {
+      "name": "headcount-customer-experience-customer-onboarding-and-implementation",
+      "skill_name": "customer-onboarding-and-implementation",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-customer-experience-customer-onboarding-and-implementation"
+    },
+    {
+      "name": "headcount-customer-experience-customer-success-management",
+      "skill_name": "customer-success-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-customer-experience-customer-success-management"
+    },
+    {
+      "name": "headcount-customer-experience-escalation-management",
+      "skill_name": "escalation-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-customer-experience-escalation-management"
+    },
+    {
+      "name": "headcount-customer-experience-self-service-and-knowledge",
+      "skill_name": "self-service-and-knowledge",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-customer-experience-self-service-and-knowledge"
+    },
+    {
+      "name": "headcount-customer-experience-support-operations",
+      "skill_name": "support-operations",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-customer-experience-support-operations"
+    },
+    {
+      "name": "headcount-customer-experience-voice-of-customer",
+      "skill_name": "voice-of-customer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-customer-experience-voice-of-customer"
+    },
+    {
+      "name": "headcount-data-analytics-ai-ml-governance",
+      "skill_name": "ai-ml-governance",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-data-analytics-ai-ml-governance"
+    },
+    {
+      "name": "headcount-data-analytics-business-intelligence",
+      "skill_name": "business-intelligence",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-data-analytics-business-intelligence"
+    },
+    {
+      "name": "headcount-data-analytics-chief-data-officer",
+      "skill_name": "chief-data-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-data-analytics-chief-data-officer"
+    },
+    {
+      "name": "headcount-data-analytics-data-engineering",
+      "skill_name": "data-engineering",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-data-analytics-data-engineering"
+    },
+    {
+      "name": "headcount-data-analytics-data-governance",
+      "skill_name": "data-governance",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-data-analytics-data-governance"
+    },
+    {
+      "name": "headcount-data-analytics-data-modeling",
+      "skill_name": "data-modeling",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-data-analytics-data-modeling"
+    },
+    {
+      "name": "headcount-data-analytics-quantitative-analysis",
+      "skill_name": "quantitative-analysis",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-data-analytics-quantitative-analysis"
+    },
+    {
+      "name": "headcount-demand-generation-account-based-marketing",
+      "skill_name": "account-based-marketing",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-account-based-marketing"
+    },
+    {
+      "name": "headcount-demand-generation-ai-search-optimization",
+      "skill_name": "ai-search-optimization",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-ai-search-optimization"
+    },
+    {
+      "name": "headcount-demand-generation-app-store-optimization",
+      "skill_name": "app-store-optimization",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-app-store-optimization"
+    },
+    {
+      "name": "headcount-demand-generation-experimentation",
+      "skill_name": "experimentation",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-experimentation"
+    },
+    {
+      "name": "headcount-demand-generation-landing-page-cro-expert",
+      "skill_name": "landing-page-cro-expert",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-landing-page-cro-expert"
+    },
+    {
+      "name": "headcount-demand-generation-lead-capture",
+      "skill_name": "lead-capture",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-lead-capture"
+    },
+    {
+      "name": "headcount-demand-generation-lifecycle-messaging",
+      "skill_name": "lifecycle-messaging",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-lifecycle-messaging"
+    },
+    {
+      "name": "headcount-demand-generation-listing-distribution",
+      "skill_name": "listing-distribution",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-listing-distribution"
+    },
+    {
+      "name": "headcount-demand-generation-marketing-analytics",
+      "skill_name": "marketing-analytics",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-marketing-analytics"
+    },
+    {
+      "name": "headcount-demand-generation-paid-advertising",
+      "skill_name": "paid-advertising",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-paid-advertising"
+    },
+    {
+      "name": "headcount-demand-generation-programmatic-seo",
+      "skill_name": "programmatic-seo",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-programmatic-seo"
+    },
+    {
+      "name": "headcount-demand-generation-seo-strategy",
+      "skill_name": "seo-strategy",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-demand-generation-seo-strategy"
+    },
+    {
+      "name": "headcount-executive-agent-hierarchy",
+      "skill_name": "agent-hierarchy",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-executive-agent-hierarchy"
+    },
+    {
+      "name": "headcount-executive-ai-research-analyst",
+      "skill_name": "ai-research-analyst",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-executive-ai-research-analyst"
+    },
+    {
+      "name": "headcount-executive-business-growth-consultant",
+      "skill_name": "business-growth-consultant",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-executive-business-growth-consultant"
+    },
+    {
+      "name": "headcount-executive-ceo-advisor",
+      "skill_name": "ceo-advisor",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-executive-ceo-advisor"
+    },
+    {
+      "name": "headcount-executive-chief-executive",
+      "skill_name": "chief-executive",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-executive-chief-executive"
+    },
+    {
+      "name": "headcount-executive-company-onboarding",
+      "skill_name": "company-onboarding",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-executive-company-onboarding"
+    },
+    {
+      "name": "headcount-executive-fundraising-and-investor-relations",
+      "skill_name": "fundraising-and-investor-relations",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-executive-fundraising-and-investor-relations"
+    },
+    {
+      "name": "headcount-executive-saas-idea-validator",
+      "skill_name": "saas-idea-validator",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-executive-saas-idea-validator"
+    },
+    {
+      "name": "headcount-finance-budgeting-and-forecasting",
+      "skill_name": "budgeting-and-forecasting",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-budgeting-and-forecasting"
+    },
+    {
+      "name": "headcount-finance-capital-allocation",
+      "skill_name": "capital-allocation",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-capital-allocation"
+    },
+    {
+      "name": "headcount-finance-capital-structure-and-covenants",
+      "skill_name": "capital-structure-and-covenants",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-capital-structure-and-covenants"
+    },
+    {
+      "name": "headcount-finance-chief-financial-officer",
+      "skill_name": "chief-financial-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-chief-financial-officer"
+    },
+    {
+      "name": "headcount-finance-cost-accounting",
+      "skill_name": "cost-accounting",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-cost-accounting"
+    },
+    {
+      "name": "headcount-finance-financial-modeling",
+      "skill_name": "financial-modeling",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-financial-modeling"
+    },
+    {
+      "name": "headcount-finance-financial-reporting-and-close",
+      "skill_name": "financial-reporting-and-close",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-financial-reporting-and-close"
+    },
+    {
+      "name": "headcount-finance-financial-statement-analysis",
+      "skill_name": "financial-statement-analysis",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-financial-statement-analysis"
+    },
+    {
+      "name": "headcount-finance-internal-controls-and-audit",
+      "skill_name": "internal-controls-and-audit",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-internal-controls-and-audit"
+    },
+    {
+      "name": "headcount-finance-revenue-recognition",
+      "skill_name": "revenue-recognition",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-revenue-recognition"
+    },
+    {
+      "name": "headcount-finance-tax",
+      "skill_name": "tax",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-tax"
+    },
+    {
+      "name": "headcount-finance-treasury-and-liquidity",
+      "skill_name": "treasury-and-liquidity",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-treasury-and-liquidity"
+    },
+    {
+      "name": "headcount-finance-unit-economics",
+      "skill_name": "unit-economics",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-finance-unit-economics"
+    },
+    {
+      "name": "headcount-it-operations-backup-and-recovery",
+      "skill_name": "backup-and-recovery",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-backup-and-recovery"
+    },
+    {
+      "name": "headcount-it-operations-chief-information-officer",
+      "skill_name": "chief-information-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-chief-information-officer"
+    },
+    {
+      "name": "headcount-it-operations-cloud-administration",
+      "skill_name": "cloud-administration",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-cloud-administration"
+    },
+    {
+      "name": "headcount-it-operations-collaboration-platform-administration",
+      "skill_name": "collaboration-platform-administration",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-collaboration-platform-administration"
+    },
+    {
+      "name": "headcount-it-operations-endpoint-management",
+      "skill_name": "endpoint-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-endpoint-management"
+    },
+    {
+      "name": "headcount-it-operations-identity-lifecycle-administration",
+      "skill_name": "identity-lifecycle-administration",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-identity-lifecycle-administration"
+    },
+    {
+      "name": "headcount-it-operations-it-asset-management",
+      "skill_name": "it-asset-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-it-asset-management"
+    },
+    {
+      "name": "headcount-it-operations-network-administration",
+      "skill_name": "network-administration",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-network-administration"
+    },
+    {
+      "name": "headcount-it-operations-service-desk",
+      "skill_name": "service-desk",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-service-desk"
+    },
+    {
+      "name": "headcount-it-operations-systems-administration",
+      "skill_name": "systems-administration",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-systems-administration"
+    },
+    {
+      "name": "headcount-it-operations-telephony-and-conferencing",
+      "skill_name": "telephony-and-conferencing",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-telephony-and-conferencing"
+    },
+    {
+      "name": "headcount-it-operations-virtualization-operations",
+      "skill_name": "virtualization-operations",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-it-operations-virtualization-operations"
+    },
+    {
+      "name": "headcount-legal-risk-chief-legal-and-risk-officer",
+      "skill_name": "chief-legal-and-risk-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-legal-risk-chief-legal-and-risk-officer"
+    },
+    {
+      "name": "headcount-legal-risk-contract-review",
+      "skill_name": "contract-review",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-legal-risk-contract-review"
+    },
+    {
+      "name": "headcount-legal-risk-corporate-governance",
+      "skill_name": "corporate-governance",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-legal-risk-corporate-governance"
+    },
+    {
+      "name": "headcount-legal-risk-disputes-and-legal-holds",
+      "skill_name": "disputes-and-legal-holds",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-legal-risk-disputes-and-legal-holds"
+    },
+    {
+      "name": "headcount-legal-risk-enterprise-risk",
+      "skill_name": "enterprise-risk",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-legal-risk-enterprise-risk"
+    },
+    {
+      "name": "headcount-legal-risk-intellectual-property",
+      "skill_name": "intellectual-property",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-legal-risk-intellectual-property"
+    },
+    {
+      "name": "headcount-legal-risk-privacy-and-data-protection",
+      "skill_name": "privacy-and-data-protection",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-legal-risk-privacy-and-data-protection"
+    },
+    {
+      "name": "headcount-legal-risk-regulatory-compliance",
+      "skill_name": "regulatory-compliance",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-legal-risk-regulatory-compliance"
+    },
+    {
+      "name": "headcount-marketing-behavioral-marketing",
+      "skill_name": "behavioral-marketing",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-behavioral-marketing"
+    },
+    {
+      "name": "headcount-marketing-brand-voice",
+      "skill_name": "brand-voice",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-brand-voice"
+    },
+    {
+      "name": "headcount-marketing-chief-content-officer",
+      "skill_name": "chief-content-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-chief-content-officer"
+    },
+    {
+      "name": "headcount-marketing-chief-marketing-officer",
+      "skill_name": "chief-marketing-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-chief-marketing-officer"
+    },
+    {
+      "name": "headcount-marketing-content-strategy",
+      "skill_name": "content-strategy",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-content-strategy"
+    },
+    {
+      "name": "headcount-marketing-customer-research",
+      "skill_name": "customer-research",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-customer-research"
+    },
+    {
+      "name": "headcount-marketing-events-and-field-marketing",
+      "skill_name": "events-and-field-marketing",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-events-and-field-marketing"
+    },
+    {
+      "name": "headcount-marketing-marketing-campaign-planner",
+      "skill_name": "marketing-campaign-planner",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-marketing-campaign-planner"
+    },
+    {
+      "name": "headcount-marketing-marketing-copywriting",
+      "skill_name": "marketing-copywriting",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-marketing-copywriting"
+    },
+    {
+      "name": "headcount-marketing-marketing-planning",
+      "skill_name": "marketing-planning",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-marketing-planning"
+    },
+    {
+      "name": "headcount-marketing-newsletter-writer",
+      "skill_name": "newsletter-writer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-newsletter-writer"
+    },
+    {
+      "name": "headcount-marketing-partnership-marketing",
+      "skill_name": "partnership-marketing",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-partnership-marketing"
+    },
+    {
+      "name": "headcount-marketing-positioning-and-messaging",
+      "skill_name": "positioning-and-messaging",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-positioning-and-messaging"
+    },
+    {
+      "name": "headcount-marketing-product-launch",
+      "skill_name": "product-launch",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-product-launch"
+    },
+    {
+      "name": "headcount-marketing-public-relations",
+      "skill_name": "public-relations",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-public-relations"
+    },
+    {
+      "name": "headcount-marketing-social-post-craft",
+      "skill_name": "social-post-craft",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-social-post-craft"
+    },
+    {
+      "name": "headcount-marketing-video-content",
+      "skill_name": "video-content",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-video-content"
+    },
+    {
+      "name": "headcount-marketing-visual-content",
+      "skill_name": "visual-content",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-visual-content"
+    },
+    {
+      "name": "headcount-marketing-youtube-producer",
+      "skill_name": "youtube-producer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-marketing-youtube-producer"
+    },
+    {
+      "name": "headcount-operations-business-continuity-and-resilience",
+      "skill_name": "business-continuity-and-resilience",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-business-continuity-and-resilience"
+    },
+    {
+      "name": "headcount-operations-capacity-and-demand-planning",
+      "skill_name": "capacity-and-demand-planning",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-capacity-and-demand-planning"
+    },
+    {
+      "name": "headcount-operations-chief-operating-officer",
+      "skill_name": "chief-operating-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-chief-operating-officer"
+    },
+    {
+      "name": "headcount-operations-facilities-and-workplace",
+      "skill_name": "facilities-and-workplace",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-facilities-and-workplace"
+    },
+    {
+      "name": "headcount-operations-incident-management",
+      "skill_name": "incident-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-incident-management"
+    },
+    {
+      "name": "headcount-operations-operating-cadence",
+      "skill_name": "operating-cadence",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-operating-cadence"
+    },
+    {
+      "name": "headcount-operations-process-design",
+      "skill_name": "process-design",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-process-design"
+    },
+    {
+      "name": "headcount-operations-procurement-and-sourcing",
+      "skill_name": "procurement-and-sourcing",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-procurement-and-sourcing"
+    },
+    {
+      "name": "headcount-operations-quality-management",
+      "skill_name": "quality-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-quality-management"
+    },
+    {
+      "name": "headcount-operations-service-level-management",
+      "skill_name": "service-level-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-service-level-management"
+    },
+    {
+      "name": "headcount-operations-supply-chain-and-logistics",
+      "skill_name": "supply-chain-and-logistics",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-supply-chain-and-logistics"
+    },
+    {
+      "name": "headcount-operations-vendor-management",
+      "skill_name": "vendor-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-operations-vendor-management"
+    },
+    {
+      "name": "headcount-people-benefits-and-leave",
+      "skill_name": "benefits-and-leave",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-benefits-and-leave"
+    },
+    {
+      "name": "headcount-people-chief-human-resources-officer",
+      "skill_name": "chief-human-resources-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-chief-human-resources-officer"
+    },
+    {
+      "name": "headcount-people-compensation-and-leveling",
+      "skill_name": "compensation-and-leveling",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-compensation-and-leveling"
+    },
+    {
+      "name": "headcount-people-employee-relations",
+      "skill_name": "employee-relations",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-employee-relations"
+    },
+    {
+      "name": "headcount-people-employment-compliance",
+      "skill_name": "employment-compliance",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-employment-compliance"
+    },
+    {
+      "name": "headcount-people-hiring-and-interviewing",
+      "skill_name": "hiring-and-interviewing",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-hiring-and-interviewing"
+    },
+    {
+      "name": "headcount-people-learning-and-development",
+      "skill_name": "learning-and-development",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-learning-and-development"
+    },
+    {
+      "name": "headcount-people-onboarding-and-offboarding",
+      "skill_name": "onboarding-and-offboarding",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-onboarding-and-offboarding"
+    },
+    {
+      "name": "headcount-people-org-design",
+      "skill_name": "org-design",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-org-design"
+    },
+    {
+      "name": "headcount-people-payroll-operations",
+      "skill_name": "payroll-operations",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-payroll-operations"
+    },
+    {
+      "name": "headcount-people-performance-management",
+      "skill_name": "performance-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-performance-management"
+    },
+    {
+      "name": "headcount-people-workforce-planning",
+      "skill_name": "workforce-planning",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-people-workforce-planning"
+    },
+    {
+      "name": "headcount-pmo-benefits-realization",
+      "skill_name": "benefits-realization",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-pmo-benefits-realization"
+    },
+    {
+      "name": "headcount-pmo-change-and-adoption",
+      "skill_name": "change-and-adoption",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-pmo-change-and-adoption"
+    },
+    {
+      "name": "headcount-pmo-dependency-and-risk-management",
+      "skill_name": "dependency-and-risk-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-pmo-dependency-and-risk-management"
+    },
+    {
+      "name": "headcount-pmo-estimating-and-contingency",
+      "skill_name": "estimating-and-contingency",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-pmo-estimating-and-contingency"
+    },
+    {
+      "name": "headcount-pmo-head-of-pmo",
+      "skill_name": "head-of-pmo",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-pmo-head-of-pmo"
+    },
+    {
+      "name": "headcount-pmo-portfolio-governance",
+      "skill_name": "portfolio-governance",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-pmo-portfolio-governance"
+    },
+    {
+      "name": "headcount-pmo-program-management",
+      "skill_name": "program-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-pmo-program-management"
+    },
+    {
+      "name": "headcount-pmo-project-delivery",
+      "skill_name": "project-delivery",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-pmo-project-delivery"
+    },
+    {
+      "name": "headcount-pmo-schedule-development-and-analysis",
+      "skill_name": "schedule-development-and-analysis",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-pmo-schedule-development-and-analysis"
+    },
+    {
+      "name": "headcount-product-brand-identity",
+      "skill_name": "brand-identity",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-product-brand-identity"
+    },
+    {
+      "name": "headcount-product-chief-product-officer",
+      "skill_name": "chief-product-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-product-chief-product-officer"
+    },
+    {
+      "name": "headcount-product-design-styles",
+      "skill_name": "design-styles",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-product-design-styles"
+    },
+    {
+      "name": "headcount-product-design-system",
+      "skill_name": "design-system",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-product-design-system"
+    },
+    {
+      "name": "headcount-product-interface-craft",
+      "skill_name": "interface-craft",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-product-interface-craft"
+    },
+    {
+      "name": "headcount-product-interface-redesign",
+      "skill_name": "interface-redesign",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-product-interface-redesign"
+    },
+    {
+      "name": "headcount-product-presentation-design",
+      "skill_name": "presentation-design",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-product-presentation-design"
+    },
+    {
+      "name": "headcount-product-product-discovery",
+      "skill_name": "product-discovery",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-product-product-discovery"
+    },
+    {
+      "name": "headcount-product-product-requirements",
+      "skill_name": "product-requirements",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-product-product-requirements"
+    },
+    {
+      "name": "headcount-product-ux-product-auditor",
+      "skill_name": "ux-product-auditor",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-product-ux-product-auditor"
+    },
+    {
+      "name": "headcount-product-visual-reference-generation",
+      "skill_name": "visual-reference-generation",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-product-visual-reference-generation"
+    },
+    {
+      "name": "headcount-revenue-activation",
+      "skill_name": "activation",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-revenue-activation"
+    },
+    {
+      "name": "headcount-revenue-chief-revenue-officer",
+      "skill_name": "chief-revenue-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-revenue-chief-revenue-officer"
+    },
+    {
+      "name": "headcount-revenue-deal-negotiation",
+      "skill_name": "deal-negotiation",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-revenue-deal-negotiation"
+    },
+    {
+      "name": "headcount-revenue-outbound-prospecting",
+      "skill_name": "outbound-prospecting",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-revenue-outbound-prospecting"
+    },
+    {
+      "name": "headcount-revenue-pricing-and-packaging",
+      "skill_name": "pricing-and-packaging",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-revenue-pricing-and-packaging"
+    },
+    {
+      "name": "headcount-revenue-referral-programs",
+      "skill_name": "referral-programs",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-revenue-referral-programs"
+    },
+    {
+      "name": "headcount-revenue-retention",
+      "skill_name": "retention",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-revenue-retention"
+    },
+    {
+      "name": "headcount-revenue-revenue-operations",
+      "skill_name": "revenue-operations",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-revenue-revenue-operations"
+    },
+    {
+      "name": "headcount-revenue-sales-compensation-and-territory",
+      "skill_name": "sales-compensation-and-territory",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-revenue-sales-compensation-and-territory"
+    },
+    {
+      "name": "headcount-revenue-sales-enablement",
+      "skill_name": "sales-enablement",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-revenue-sales-enablement"
+    },
+    {
+      "name": "headcount-security-access-and-identity",
+      "skill_name": "access-and-identity",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-security-access-and-identity"
+    },
+    {
+      "name": "headcount-security-chief-information-security-officer",
+      "skill_name": "chief-information-security-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-security-chief-information-security-officer"
+    },
+    {
+      "name": "headcount-security-data-protection-and-encryption",
+      "skill_name": "data-protection-and-encryption",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-security-data-protection-and-encryption"
+    },
+    {
+      "name": "headcount-security-detection-and-monitoring",
+      "skill_name": "detection-and-monitoring",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-security-detection-and-monitoring"
+    },
+    {
+      "name": "headcount-security-incident-response",
+      "skill_name": "incident-response",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-security-incident-response"
+    },
+    {
+      "name": "headcount-security-security-architecture-review",
+      "skill_name": "security-architecture-review",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-security-security-architecture-review"
+    },
+    {
+      "name": "headcount-security-threat-modeling",
+      "skill_name": "threat-modeling",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-security-threat-modeling"
+    },
+    {
+      "name": "headcount-security-vulnerability-management",
+      "skill_name": "vulnerability-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-security-vulnerability-management"
+    },
+    {
+      "name": "headcount-technology-ai-workflow-architect",
+      "skill_name": "ai-workflow-architect",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-ai-workflow-architect"
+    },
+    {
+      "name": "headcount-technology-api-design",
+      "skill_name": "api-design",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-api-design"
+    },
+    {
+      "name": "headcount-technology-branch-and-worktree-workflow",
+      "skill_name": "branch-and-worktree-workflow",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-branch-and-worktree-workflow"
+    },
+    {
+      "name": "headcount-technology-chief-technology-officer",
+      "skill_name": "chief-technology-officer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-chief-technology-officer"
+    },
+    {
+      "name": "headcount-technology-cloud-infrastructure",
+      "skill_name": "cloud-infrastructure",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-cloud-infrastructure"
+    },
+    {
+      "name": "headcount-technology-code-review",
+      "skill_name": "code-review",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-code-review"
+    },
+    {
+      "name": "headcount-technology-completion-verification",
+      "skill_name": "completion-verification",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-completion-verification"
+    },
+    {
+      "name": "headcount-technology-data-migration",
+      "skill_name": "data-migration",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-data-migration"
+    },
+    {
+      "name": "headcount-technology-implementation-planning",
+      "skill_name": "implementation-planning",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-implementation-planning"
+    },
+    {
+      "name": "headcount-technology-observability-and-reliability",
+      "skill_name": "observability-and-reliability",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-observability-and-reliability"
+    },
+    {
+      "name": "headcount-technology-parallel-agent-delivery",
+      "skill_name": "parallel-agent-delivery",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-parallel-agent-delivery"
+    },
+    {
+      "name": "headcount-technology-prompt-optimizer",
+      "skill_name": "prompt-optimizer",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-prompt-optimizer"
+    },
+    {
+      "name": "headcount-technology-release-and-deployment",
+      "skill_name": "release-and-deployment",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-release-and-deployment"
+    },
+    {
+      "name": "headcount-technology-skill-authoring",
+      "skill_name": "skill-authoring",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-skill-authoring"
+    },
+    {
+      "name": "headcount-technology-solution-architecture",
+      "skill_name": "solution-architecture",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-solution-architecture"
+    },
+    {
+      "name": "headcount-technology-solution-exploration",
+      "skill_name": "solution-exploration",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-solution-exploration"
+    },
+    {
+      "name": "headcount-technology-systematic-debugging",
+      "skill_name": "systematic-debugging",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-systematic-debugging"
+    },
+    {
+      "name": "headcount-technology-technical-debt-management",
+      "skill_name": "technical-debt-management",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-technical-debt-management"
+    },
+    {
+      "name": "headcount-technology-test-driven-development",
+      "skill_name": "test-driven-development",
+      "version": null,
+      "source": "https://github.com/cbrock84/headcount",
+      "path": "skills/headcount-technology-test-driven-development"
+    },
+    {
+      "name": "answerzhao-agent-skills-web-reader",
+      "skill_name": "web-reader",
+      "version": null,
+      "source": "LobeHub Market",
+      "path": "skills/answerzhao-agent-skills-web-reader"
+    },
+    {
+      "name": "bear2u-my-skills-card-news-generator-v2",
+      "skill_name": "card-news-generator",
+      "version": null,
+      "source": "LobeHub Market",
+      "path": "skills/bear2u-my-skills-card-news-generator-v2"
+    },
+    {
+      "name": "majesticlabs-dev-majestic-marketplace-content-atomizer",
+      "skill_name": "content-atomizer",
+      "version": null,
+      "source": "LobeHub Market",
+      "path": "skills/majesticlabs-dev-majestic-marketplace-content-atomizer"
+    },
+    {
+      "name": "neversight-skills_feed-community-marketing",
+      "skill_name": "community-marketing",
+      "version": null,
+      "source": "LobeHub Market",
+      "path": "skills/neversight-skills_feed-community-marketing"
+    },
+    {
+      "name": "neversight-skills_feed-social-media-marketing",
+      "skill_name": "social-media-marketing",
+      "version": null,
+      "source": "LobeHub Market",
+      "path": "skills/neversight-skills_feed-social-media-marketing"
+    },
+    {
+      "name": "sickn33-antigravity-awesome-skills-content-marketer",
+      "skill_name": "content-marketer",
+      "version": null,
+      "source": "LobeHub Market",
+      "path": "skills/sickn33-antigravity-awesome-skills-content-marketer"
+    },
+    {
+      "name": "sickn33-antigravity-awesome-skills-seo-content-auditor",
+      "skill_name": "seo-content-auditor",
+      "version": null,
+      "source": "LobeHub Market",
+      "path": "skills/sickn33-antigravity-awesome-skills-seo-content-auditor"
+    },
+    {
+      "name": "universal-skills-router",
+      "skill_name": "universal-skills-router",
+      "version": "1.0.0",
+      "source": "bundle",
+      "path": "skills/universal-skills-router"
+    }
+  ]
+}
